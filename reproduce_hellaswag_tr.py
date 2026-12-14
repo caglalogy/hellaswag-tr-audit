@@ -229,7 +229,8 @@ def main() -> None:
     d = res["duplicates"]
     print(f"Öğe sayısı: {n}  {res['subset_sizes']}")
     print(f"Okumadan çözme: %{100*s['overall']['acc']:.1f} "
-          f"[{100*s['overall']['ci95'][0]:.1f}–{100*s['overall']['ci95'][1]:.1f}] (şans %25)")
+          f"[binom GA {100*s['overall']['ci95'][0]:.1f}–{100*s['overall']['ci95'][1]:.1f}; "
+          f"tekrarları hesaba katan küme GA için robustness_hellaswag_tr.py] (şans %25)")
     print(f"  1mQA %{100*s['1mQA']['acc']:.1f} · wikihow %{100*s['wikihow']['acc']:.1f} · "
           f"sadece en uzun şık %{100*s['rule_longest_only']:.1f} · "
           f"tek küçük harfli şık {s['rule_unique_lowercase']['correct']}/"
