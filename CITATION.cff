@@ -6,7 +6,7 @@ authors:
   - family-names: "Şener"
     given-names: "Çağla"
 license: Apache-2.0
-repository-code: "[https://github.com/KULLANICI/hellaswag-tr-audit]"
+repository-code: "https://github.com/caglalogy/hellaswag-tr-audit"
 url: "[blog-bağlantısı]"
 date-released: "[YYYY-AA-GG]"
 version: "1.0.0"
