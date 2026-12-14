@@ -25,7 +25,7 @@ Kuralları seçmek için yedi kurallık önceden ilan edilmiş bir aile kullanı
 
 ## Yeniden üretim
 
-Gereken tek şey Python 3.9 veya üstü. Dış bağımlılık yok.
+Gereken tek şey Python 3.9 veya üstü. Dış bağımlılık yok. (Otomatik test 3.10 ve 3.12 ile çalışıyor, 3.9 yerelde test edildi.)
 
 ```bash
 python3 reproduce_hellaswag_tr.py --out results/    # ana bulgular ve ID listeleri (<1 sn)
