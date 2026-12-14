@@ -1,0 +1,9 @@
+# İndirilen veri seti önbelleği: veri setinin metni repoya girmemeli
+.cache/
+*.json.tmp
+# Python
+__pycache__/
+*.pyc
+.venv/
+# macOS
+.DS_Store

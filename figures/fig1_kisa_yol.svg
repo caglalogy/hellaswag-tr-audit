@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 455" width="780" height="455" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" role="img" aria-label="HellaSwag-TR: shortcut baseline'lar ve raporlanan model puanları">
+<rect width="780" height="455" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">HellaSwag-TR: soruyu anlamadan ulaşılan doğruluk</text>
+<text x="24" y="54" font-size="13" fill="#666666">Doğruluk (%), çizgiler %95 güven aralığı. <tspan fill="#257de0" font-weight="600">■</tspan> TÜBİTAK'ın raporladığı model puanları  <tspan fill="#f47230" font-weight="600">■</tspan> shortcut baseline'lar</text>
+<line x1="210.0" y1="80" x2="210.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="210.0" y="344" font-size="11" fill="#666666" text-anchor="middle">0</text>
+<line x1="270.0" y1="80" x2="270.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="270.0" y="344" font-size="11" fill="#666666" text-anchor="middle">10</text>
+<line x1="330.0" y1="80" x2="330.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="330.0" y="344" font-size="11" fill="#666666" text-anchor="middle">20</text>
+<line x1="390.0" y1="80" x2="390.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="390.0" y="344" font-size="11" fill="#666666" text-anchor="middle">30</text>
+<line x1="450.0" y1="80" x2="450.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="450.0" y="344" font-size="11" fill="#666666" text-anchor="middle">40</text>
+<line x1="510.0" y1="80" x2="510.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="510.0" y="344" font-size="11" fill="#666666" text-anchor="middle">50</text>
+<line x1="570.0" y1="80" x2="570.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="570.0" y="344" font-size="11" fill="#666666" text-anchor="middle">60</text>
+<line x1="630.0" y1="80" x2="630.0" y2="328" stroke="#ececec" stroke-width="1"/>
+<text x="630.0" y="344" font-size="11" fill="#666666" text-anchor="middle">70</text>
+<text x="200" y="104.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">Yüzeysel özellik modeli*</text>
+<path d="M210,86 H564.3 Q568.3,86 568.3,90 V110 Q568.3,114 564.3,114 H210 Z" fill="#f47230"><title>Yüzeysel özellik modeli*: %59,7 (GA 56,9–62,5)</title></path>
+<line x1="551.4" y1="100.0" x2="585.0" y2="100.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="551.4" y1="95.0" x2="551.4" y2="105.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="585.0" y1="95.0" x2="585.0" y2="105.0" stroke="#191919" stroke-width="1.5"/>
+<text x="593.0" y="104.0" font-size="13" fill="#191919" font-weight="600">59,7</text>
+<text x="200" y="146.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Bilge-9B-base</text>
+<path d="M210,128 H556.4 Q560.4,128 560.4,132 V152 Q560.4,156 556.4,156 H210 Z" fill="#257de0"><title>Bilge-9B-base: %58,4 (GA 55,9–60,9)</title></path>
+<line x1="545.7" y1="142.0" x2="575.1" y2="142.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="545.7" y1="137.0" x2="545.7" y2="147.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="575.1" y1="137.0" x2="575.1" y2="147.0" stroke="#191919" stroke-width="1.5"/>
+<text x="583.1" y="146.0" font-size="13" fill="#191919" font-weight="400">58,4</text>
+<text x="200" y="188.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">gemma-2-9b</text>
+<path d="M210,170 H554.2 Q558.2,170 558.2,174 V194 Q558.2,198 554.2,198 H210 Z" fill="#257de0"><title>gemma-2-9b: %58,0 (GA 55,6–60,5)</title></path>
+<line x1="543.5" y1="184.0" x2="573.0" y2="184.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="543.5" y1="179.0" x2="543.5" y2="189.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="573.0" y1="179.0" x2="573.0" y2="189.0" stroke="#191919" stroke-width="1.5"/>
+<text x="581.0" y="188.0" font-size="13" fill="#191919" font-weight="400">58,0</text>
+<text x="200" y="230.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">Okumadan uygulanan kural</text>
+<path d="M210,212 H533.4 Q537.4,212 537.4,216 V236 Q537.4,240 533.4,240 H210 Z" fill="#f47230"><title>Okumadan uygulanan kural: %54,6 (GA 51,7–57,5)</title></path>
+<line x1="520.3" y1="226.0" x2="554.8" y2="226.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="520.3" y1="221.0" x2="520.3" y2="231.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="554.8" y1="221.0" x2="554.8" y2="231.0" stroke="#191919" stroke-width="1.5"/>
+<text x="562.8" y="230.0" font-size="13" fill="#191919" font-weight="600">54,6</text>
+<text x="200" y="272.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">glm-4-9b</text>
+<path d="M210,254 H531.6 Q535.6,254 535.6,258 V278 Q535.6,282 531.6,282 H210 Z" fill="#257de0"><title>glm-4-9b: %54,3 (GA 51,8–56,7)</title></path>
+<line x1="520.8" y1="268.0" x2="550.5" y2="268.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="520.8" y1="263.0" x2="520.8" y2="273.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="550.5" y1="263.0" x2="550.5" y2="273.0" stroke="#191919" stroke-width="1.5"/>
+<text x="558.5" y="272.0" font-size="13" fill="#191919" font-weight="400">54,3</text>
+<text x="200" y="314.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Qwen3-8B-Base</text>
+<path d="M210,296 H509.1 Q513.1,296 513.1,300 V320 Q513.1,324 509.1,324 H210 Z" fill="#257de0"><title>Qwen3-8B-Base: %50,5 (GA 48,0–53,0)</title></path>
+<line x1="498.1" y1="310.0" x2="528.0" y2="310.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="498.1" y1="305.0" x2="498.1" y2="315.0" stroke="#191919" stroke-width="1.5"/>
+<line x1="528.0" y1="305.0" x2="528.0" y2="315.0" stroke="#191919" stroke-width="1.5"/>
+<text x="536.0" y="314.0" font-size="13" fill="#191919" font-weight="400">50,5</text>
+<line x1="360.0" y1="74" x2="360.0" y2="328" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="366.0" y="72" font-size="12" fill="#666666">Şans: %25</text>
+<text x="24" y="368" font-size="11" fill="#666666">Model puanları: bilge.gov.tr (TÜBİTAK BİLGEM, Aralık 2026; protokol yayınlanmamış). Aralıkları yaklaşık (binom, n = 1.554).</text>
+<text x="24" y="384" font-size="11" fill="#666666">Okumadan uygulanan kural: 1mQA biçiminde küçük harfle başlayan tek şık, yoksa en uzun şık; wikihow biçiminde en kısa şık.</text>
+<text x="24" y="400" font-size="11" fill="#666666">*Yüzeysel özellik modeli: 20 özellik (biçim ve bağlamla kelime örtüşmesi; anlam yok); tekrar gruplarına göre 5 katlı çapraz doğrulama.</text>
+<text x="24" y="416" font-size="11" fill="#666666">Baseline aralıkları tekrar gruplarına göre küme bootstrap. Yeniden üretim: reproduce_ ve robustness_hellaswag_tr.py</text>
+</svg>

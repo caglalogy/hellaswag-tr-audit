@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Bu çalışmayı kullanırsanız lütfen aşağıdaki gibi kaynak gösterin."
+title: "HellaSwag-TR denetimi: shortcut baseline'lar ve tekrarlar"
+type: software
+authors:
+  - family-names: "Şener"
+    given-names: "Çağla"
+license: Apache-2.0
+repository-code: "[https://github.com/KULLANICI/hellaswag-tr-audit]"
+url: "[blog-bağlantısı]"
+date-released: "[YYYY-AA-GG]"
+version: "1.0.0"
+keywords:
+  - Turkish
+  - benchmark
+  - evaluation
+  - HellaSwag
+  - annotation artifacts
+  - shortcut learning

@@ -1,0 +1,32 @@
+name: reproduce
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Ana bulgular
+        run: python3 reproduce_hellaswag_tr.py --out out/
+      - name: Sağlamlık analizleri
+        run: python3 robustness_hellaswag_tr.py --out out/
+      - name: Sonuçları karşılaştır
+        run: python3 check_results.py --expected results/ --actual out/
+      - name: Şekli yeniden üret ve karşılaştır
+        run: |
+          python3 make_figure.py --results out/ --out out/fig1_kisa_yol.svg
+          diff figures/fig1_kisa_yol.svg out/fig1_kisa_yol.svg
