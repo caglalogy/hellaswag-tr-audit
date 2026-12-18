@@ -1,6 +1,6 @@
 # HellaSwag-TR denetimi: shortcut baseline'lar ve tekrarlar
 
-Bu repo, **[Soruyu Okumadan Yarıdan Fazlası: HellaSwag-TR Gerçekte Neyi Ölçüyor?]([blog-bağlantısı])** yazısındaki her sayıyı yeniden üreten kodu içerir.
+Bu repo, **[Soruyu Okumadan Yarıdan Fazlası: HellaSwag-TR Gerçekte Neyi Ölçüyor?](https://substack.com/home/post/p-229947322)** yazısındaki her sayıyı yeniden üreten kodu içerir.
 
 İncelenen veri seti, TÜBİTAK BİLGEM'in yayınladığı [`BILGEM-AI/Hellaswag-TR`](https://huggingface.co/datasets/BILGEM-AI/Hellaswag-TR) (1.554 soru, revizyon `55e4ac26`). Bu repodaki bulguların hepsi **deterministik**. LLM yargısı ya da öznel etiketleme kullanılmadı.
 
